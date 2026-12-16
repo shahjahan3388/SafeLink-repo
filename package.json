@@ -1,0 +1,18 @@
+{
+  "name": "safelink-pakistan",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SafeLink Pakistan — Emergency Safety Platform (Core + 7 Real-World Features + Password Recovery)",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "migrate": "npm --prefix server run migrate",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
